@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { --contrast: 1; }
+
+[data-high-contrast="true"] { filter: contrast(1.25); }
+
+button { min-height: 48px; }
+body { font-size: 18px; }
+
